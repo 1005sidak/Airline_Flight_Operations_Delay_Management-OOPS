@@ -1,0 +1,56 @@
+Pilot P001 -> AI101
+Gate G1 -> AI101
+Runway RW-1 -> AI101
+Applied delays to AI101: {'weather': 0, 'emergency': 0, 'load': 10, 'baggage': 0, 'base': 0}
+Released resources for AI101
+Pilot P001 -> AI102
+Gate G1 -> AI102
+Runway RW-1 -> AI102
+Applied delays to AI102: {'weather': 20, 'emergency': 15, 'load': 5, 'baggage': 0, 'base': 0}
+Released resources for AI102
+Pilot P001 -> AI103
+Gate G1 -> AI103
+Runway RW-1 -> AI103
+Applied delays to AI103: {'weather': 10, 'emergency': 25, 'load': 10, 'baggage': 0, 'base': 0}
+Released resources for AI103
+Applied CompositeDelayStrategy to AI101, delay 10 min
+Assigned Gate G1 to Flight AI101
+Assigned Runway RW-1 to Flight AI101
+Assigned Pilot P026 to Flight AI146
+Assigned Gate G2 to Flight AI146
+Assigned Runway RW-2 to Flight AI146
+Applied CompositeDelayStrategy to AI146, delay 76 min
+Assigned Pilot P005 to Flight AI102
+Assigned Gate G1 to Flight AI102
+Assigned Runway RW-1 to Flight AI102
+Applied CompositeDelayStrategy to AI102, delay 80 min
+Assigned Pilot P007 to Flight AI106
+Assigned Gate G2 to Flight AI106
+Assigned Runway RW-2 to Flight AI106
+Applied CompositeDelayStrategy to AI106, delay 35 min
+Assigned Pilot P006 to Flight AI128
+Assigned Gate G3 to Flight AI128
+Applied CompositeDelayStrategy to AI128, delay 51 min
+Assigned Pilot P030 to Flight AI139
+Assigned Pilot P005 to Flight AI118
+Assigned Gate G1 to Flight AI118
+Assigned Runway RW-1 to Flight AI118
+Applied CompositeDelayStrategy to AI118, delay 91 min
+Assigned Pilot P002 to Flight AI103
+Assigned Gate G2 to Flight AI103
+Assigned Runway RW-2 to Flight AI103
+Applied CompositeDelayStrategy to AI103, delay 71 min
+Assigned Gate G3 to Flight AI106
+Assigned Pilot P002 to Flight AI108
+Assigned Gate G1 to Flight AI108
+Assigned Runway RW-1 to Flight AI108
+Applied CompositeDelayStrategy to AI108, delay 51 min
+Assigned Pilot P006 to Flight AI108
+Assigned Gate G2 to Flight AI108
+Assigned Runway RW-2 to Flight AI108
+Applied CompositeDelayStrategy to AI108, delay 66 min
+Applied CompositeDelayStrategy to AI108, delay 66 min
+Assigned Pilot P005 to Flight AI140
+Assigned Gate G3 to Flight AI140
+Applied CompositeDelayStrategy to AI140, delay 55 min
+Assigned Pilot P001 to Flight AI140

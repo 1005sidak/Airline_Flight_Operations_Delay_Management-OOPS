@@ -1,0 +1,28 @@
+Applied CompositeDelayStrategy to AI101, delay 10 min
+Applied CompositeDelayStrategy to AI101, delay 10 min
+Applied CompositeDelayStrategy to AI101, delay 10 min
+Applied CompositeDelayStrategy to AI101, delay 10 min
+Applied CompositeDelayStrategy to AI101, delay 10 min
+Applied CompositeDelayStrategy to AI101, delay 10 min
+Applied CompositeDelayStrategy to AI101, delay 10 min
+Assigned Gate G1 to Flight AI101
+Assigned Runway RW-1 to Flight AI101
+Assigned Gate G2 to Flight AI101
+Assigned Runway RW-2 to Flight AI101
+Assigned Pilot P005 to Flight AI101
+Assigned Pilot P010 to Flight AI143
+Assigned Gate G1 to Flight AI143
+Assigned Runway RW-1 to Flight AI143
+Applied CompositeDelayStrategy to AI143, delay 20 min
+Assigned Pilot P005 to Flight AI101
+Assigned Gate G2 to Flight AI101
+Assigned Runway RW-2 to Flight AI101
+Applied CompositeDelayStrategy to AI101, delay 85 min
+Assigned Pilot P005 to Flight AI102
+Assigned Gate G3 to Flight AI102
+Assigned Pilot P005 to Flight AI102
+Assigned Pilot P005 to Flight AI102
+Assigned Pilot P007 to Flight AI102
+Assigned Pilot P007 to Flight AI103
+Assigned Pilot P007 to Flight AI117
+Applied CompositeDelayStrategy to AI117, delay 0 min
